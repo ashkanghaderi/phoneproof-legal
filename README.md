@@ -1,6 +1,6 @@
-# PhoneProof legal pages
+# PhoneProof legal (moved)
 
-Privacy Policy and Terms of Service for the PhoneProof app, in English, Dutch, French, German, Spanish, Persian and
-Hindi. Published with GitHub Pages at https://ashkanghaderi.github.io/phoneproof-legal/
+The privacy policy, terms and support pages now live on the PhoneProof website:
+https://ashkanghaderi.github.io/phoneproof-app/
 
-Generated from the app's source texts; don't edit these files by hand.
+The pages here redirect there (made by `tools/site/legal_redirects.py` in the app repository).
